@@ -216,7 +216,7 @@
       leadSubmit.setAttribute('aria-busy','true');
       leadSubmit.textContent='Enviando seus dados…';
       leadPrivacy.textContent='Seus dados serão enviados para a equipe para dar continuidade ao atendimento.';
-      const message=`Olá! Vim pelo site. Meu nome é ${name} e meu WhatsApp é ${phone}. Gostaria de agendar uma avaliação.`;
+      const message=`Olá! Vim pelo site. Meu nome é ${name}. Gostaria de agendar uma avaliação.`;
       const handoffUrl=`https://wa.me/5518981922844?text=${encodeURIComponent(message)}`;
       const sendLead=fetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead),mode:'cors',keepalive:true})
         .catch(error=>console.error('Não foi possível confirmar o envio do formulário:',error));
